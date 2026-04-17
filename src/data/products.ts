@@ -1,0 +1,172 @@
+export interface Product {
+  id: string;
+  name: string;
+  description: string;
+  category: string;
+  retailPrice: number;
+  wholesalePrice: number;
+  moq?: number;
+  image: string;
+  badge?: string;
+  rating: number;
+  reviews: number;
+  isNewArrival?: boolean;
+  isBestSeller?: boolean;
+}
+
+export const products: Product[] = [
+  {
+    id: "1",
+    name: "Full Spectrum Hemp Oil 1000mg",
+    description: "Premium full-spectrum hemp oil crafted from organically grown plants for balanced daily wellness support.",
+    category: "Oils",
+    retailPrice: 59.99,
+    wholesalePrice: 29.99,
+    image: "https://images.unsplash.com/photo-1616362258734-6418d768e2d0?w=400&h=400&fit=crop",
+    badge: "Best Seller",
+    rating: 4.9,
+    reviews: 342,
+    isBestSeller: true,
+  },
+  {
+    id: "2",
+    name: "Hemp Gummies - Mixed Berry 750mg",
+    description: "Mixed berry hemp gummies with a smooth texture and consistent 25mg servings for easy daily use.",
+    category: "Edibles",
+    retailPrice: 39.99,
+    wholesalePrice: 19.99,
+    image: "https://images.unsplash.com/photo-1625772299848-391b6a87d7b3?w=400&h=400&fit=crop",
+    badge: "Popular",
+    rating: 4.8,
+    reviews: 218,
+    isBestSeller: true,
+  },
+  {
+    id: "3",
+    name: "Hemp Relief Cream 500mg",
+    description: "Fast-absorbing topical cream infused with hemp extract, menthol, and arnica for targeted comfort.",
+    category: "Topicals",
+    retailPrice: 44.99,
+    wholesalePrice: 22.49,
+    image: "https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?w=400&h=400&fit=crop",
+    rating: 4.7,
+    reviews: 156,
+    isBestSeller: true,
+  },
+  {
+    id: "4",
+    name: "Broad Spectrum Hemp Vape Cartridge",
+    description: "THC-free broad spectrum hemp cartridge with smooth vapor and naturally inspired terpene notes.",
+    category: "Vapes",
+    retailPrice: 34.99,
+    wholesalePrice: 17.49,
+    image: "https://images.unsplash.com/photo-1560024802-a0d1e58b94be?w=400&h=400&fit=crop",
+    rating: 4.6,
+    reviews: 128,
+    isBestSeller: true,
+  },
+  {
+    id: "5",
+    name: "Hemp Night Tincture with Melatonin",
+    description: "A calming blend of hemp extract and melatonin designed to support a more restful nighttime routine.",
+    category: "Oils",
+    retailPrice: 49.99,
+    wholesalePrice: 24.99,
+    image: "https://images.unsplash.com/photo-1611070960747-c0b95a2dbb08?w=400&h=400&fit=crop",
+    badge: "New",
+    rating: 4.8,
+    reviews: 89,
+    isNewArrival: true,
+  },
+  {
+    id: "6",
+    name: "Hemp Muscle Recovery Balm",
+    description: "Deep-penetrating recovery balm with 1000mg hemp extract and essential oils for post-activity comfort.",
+    category: "Topicals",
+    retailPrice: 54.99,
+    wholesalePrice: 27.49,
+    image: "https://images.unsplash.com/photo-1556228578-dd539282b964?w=400&h=400&fit=crop",
+    rating: 4.7,
+    reviews: 94,
+    isNewArrival: true,
+  },
+  {
+    id: "7",
+    name: "Hemp Pet Drops - For Dogs",
+    description: "A pet-friendly hemp formula made for dogs to support calm behavior, mobility, and everyday wellness.",
+    category: "Pets",
+    retailPrice: 34.99,
+    wholesalePrice: 17.49,
+    image: "https://images.unsplash.com/photo-1587300003388-59208cc962cb?w=400&h=400&fit=crop",
+    badge: "New",
+    rating: 4.9,
+    reviews: 67,
+    isNewArrival: true,
+  },
+  {
+    id: "8",
+    name: "Hemp Face Serum - Radiance Blend",
+    description: "A lightweight facial serum with hemp extract, hyaluronic acid, and vitamin C for a nourished glow.",
+    category: "Skincare",
+    retailPrice: 64.99,
+    wholesalePrice: 32.49,
+    image: "https://images.unsplash.com/photo-1570194065650-d99fb4b38b17?w=400&h=400&fit=crop",
+    rating: 4.6,
+    reviews: 73,
+    isNewArrival: true,
+  },
+  {
+    id: "9",
+    name: "Hemp Capsules - Daily Wellness 600mg",
+    description: "Easy-to-swallow hemp capsules for a steady daily routine, with 30 capsules in every bottle.",
+    category: "Edibles",
+    retailPrice: 44.99,
+    wholesalePrice: 22.49,
+    image: "https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?w=400&h=400&fit=crop",
+    rating: 4.5,
+    reviews: 112,
+  },
+  {
+    id: "10",
+    name: "Hemp Bath Bombs - Lavender",
+    description: "Relaxing lavender bath bombs with hemp extract for a soothing, spa-like soak.",
+    category: "Skincare",
+    retailPrice: 14.99,
+    wholesalePrice: 7.49,
+    image: "https://images.unsplash.com/photo-1570194065650-d99fb4b38b17?w=400&h=400&fit=crop",
+    rating: 4.8,
+    reviews: 201,
+  },
+  {
+    id: "11",
+    name: "Hemp Honey Sticks - Raw Honey",
+    description: "All-natural raw honey sticks infused with hemp extract for tea, travel, or a quick daily boost.",
+    category: "Edibles",
+    retailPrice: 24.99,
+    wholesalePrice: 12.49,
+    image: "https://images.unsplash.com/photo-1558642452-9d2a7deb7f62?w=400&h=400&fit=crop",
+    badge: "Trending",
+    rating: 4.7,
+    reviews: 88,
+  },
+  {
+    id: "12",
+    name: "Hemp Isolate Powder 99%",
+    description: "Pure hemp isolate powder with 99%+ purity. Add it to drinks, recipes, or your favorite custom blends.",
+    category: "Oils",
+    retailPrice: 39.99,
+    wholesalePrice: 19.99,
+    image: "https://images.unsplash.com/photo-1616362258734-6418d768e2d0?w=400&h=400&fit=crop",
+    rating: 4.4,
+    reviews: 56,
+  },
+];
+
+export const categories = [
+  { name: "Oils", icon: "Droplets", description: "Tinctures & Drops", count: 24 },
+  { name: "Edibles", icon: "Cookie", description: "Gummies & Capsules", count: 18 },
+  { name: "Skincare", icon: "Sparkles", description: "Creams & Serums", count: 15 },
+  { name: "Vapes", icon: "Wind", description: "Cartridges & Pens", count: 12 },
+  { name: "Pets", icon: "Heart", description: "Pet-Friendly Hemp", count: 8 },
+  { name: "Bundles", icon: "Package", description: "Value Packs", count: 6 },
+];
